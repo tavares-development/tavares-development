@@ -6,8 +6,8 @@
 
 Sou um entusiasta da tecnologia focado em **Desenvolvimento Web Front-end**. Atualmente, estou mergulhado nos estudos de criação de interfaces modernas, responsivas e dinâmicas, explorando a fundo a estrutura, a estilização e os comportamentos da web.
 
-- 🚀 Atualmente aprimorando meus conhecimentos em **HTML5**, **CSS3**, **JavaScript** e **Python**.
-- 🛠️ Utilizando **Git e GitHub** para versionamento de código e colaboração de projetos.
+- 🚀 Atualmente aprimorando meus conhecimentos em **HTML5**, **CSS3** e **JavaScript**.
+- 🛠️ Aprendendo a utilizar **Git e GitHub** para versionamento de código e colaboração de projetos.
 - 💡 Buscando constantemente aprender novas práticas de design fluido e código limpo.
 
 ---
